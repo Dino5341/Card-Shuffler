@@ -1,0 +1,34 @@
+
+public class Card
+{
+   //data fields(instance variables)
+   private String[] Deck = {"heartsAce ","heartsTwo ","heartsThree ","heartsFour ","heartsFive ","heartsSix ","heartsSeven ","heartsEight ","heartsNine ","heartsTen ","heartsJack ","heartsQueen ","heartsKing","spadesAce","spadesTwo","spadesThree","spadesFour","spadesFive","spadesSix","spadesSeven","spadesEight","spadesNine","spadesTen","spadesJack","spadesQueen","spadesKing","diamondsAce","diamondsTwo","diamondsThree","diamondsFour","diamondsFive","diamondsSix","diamondsSeven","diamondsEight","diamondsNine","diamondsTen","diamondsJack","diamondsQueen","diamondsKing","clubsAce","clubsTwo","clubsThree","clubsFour","clubsFive","clubsSix","clubsSeven","clubsEight","clubsNine","clubsTen","clubsJack","clubsQueen","clubsKing"};
+   private String[] originalDeck = {"heartsAce","heartsTwo","heartsThree","heartsFour","heartsFive","heartsSix","heartsSeven","heartsEight","heartsNine","heartsTen","heartsJack","heartsQueen","heartsKing","spadesAce","spadesTwo","spadesThree","spadesFour","spadesFive","spadesSix","spadesSeven","spadesEight","spadesNine","spadesTen","spadesJack","spadesQueen","spadesKing","diamondsAce","diamondsTwo","diamondsThree","diamondsFour","diamondsFive","diamondsSix","diamondsSeven","diamondsEight","diamondsNine","diamondsTen","diamondsJack","diamondsQueen","diamondsKing","clubsAce","clubsTwo","clubsThree","clubsFour","clubsFive","clubsSix","clubsSeven","clubsEight","clubsNine","clubsTen","clubsJack","clubsQueen","clubsKing"};
+   public Card()
+   {
+      Deck = originalDeck;
+   }
+   
+   public void printDeck()
+   {
+      for(int i = 0; i < Deck.length; i++)
+      {
+         System.out.print(Deck[i] + " ");
+      }
+   }
+   public void shuffle()
+   {
+      
+      String firstCard = ""; // too help switch cards and too shuffle
+      String secondCard = "";
+      int switchedIndex = 0;
+      for(int i = 0; i < Deck.length; i++)
+      {
+          switchedIndex = (int)(Math.random() * 52)+0;
+          firstCard = Deck[i];
+          secondCard = Deck[switchedIndex];
+          Deck[i] = secondCard;
+          Deck[switchedIndex] = firstCard;       
+      }
+   }
+}
