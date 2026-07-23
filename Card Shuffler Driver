@@ -1,0 +1,13 @@
+public class Casino{
+
+    public static void main(String[] args)
+    {
+        Card dealer = new Card();
+        System.out.println("Original Deck:");
+        dealer.printDeck();
+        dealer.shuffle();
+        System.out.println("\nShuffled Deck:");
+        dealer.printDeck();
+    } 
+
+}
